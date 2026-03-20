@@ -1,0 +1,173 @@
+{
+  "date": "2026-03-20",
+  "region": {
+    "id": "western-pacific-nav",
+    "name": "Philippine Sea Operations Box",
+    "centerLatitude": 12.0,
+    "centerLongitude": 132.0,
+    "latitudeDelta": 12.0,
+    "longitudeDelta": 14.0
+  },
+  "headline": "Fresh easterlies and moderate wave energy dominate the central box, with higher risk east of 134E.",
+  "routeAdvisory": "Favor the western side of the box for lower gust and wave exposure. Eastern legs face a sharper risk climb near the storm corridor.",
+  "notes": [
+    "Wind and wave energy increase toward the northeastern quadrant.",
+    "Pressure remains lower along the eastern edge, consistent with tropical influence.",
+    "Precipitation is intermittent but concentrated along the storm-adjacent corridor."
+  ],
+  "points": [
+    {
+      "id": "76CB3108-1548-4FCB-97FE-148B41DBA101",
+      "latitude": 8.0,
+      "longitude": 127.0,
+      "label": "NAV-01",
+      "values": {
+        "windSpeed": 8.4,
+        "windDirection": 82.0,
+        "gust": 11.0,
+        "waveHeight": 1.2,
+        "waveDirection": 95.0,
+        "wavePeriod": 6.5,
+        "seaCurrent": 0.4,
+        "pressure": 1014.0,
+        "precipitation": 4.0
+      }
+    },
+    {
+      "id": "B08A14C7-587E-4DBA-BF17-C15B146A7602",
+      "latitude": 8.4,
+      "longitude": 131.0,
+      "label": "NAV-02",
+      "values": {
+        "windSpeed": 10.6,
+        "windDirection": 88.0,
+        "gust": 14.0,
+        "waveHeight": 1.7,
+        "waveDirection": 102.0,
+        "wavePeriod": 7.2,
+        "seaCurrent": 0.5,
+        "pressure": 1012.0,
+        "precipitation": 6.0
+      }
+    },
+    {
+      "id": "2851FB38-161E-460C-B83A-7304D9F71F03",
+      "latitude": 8.9,
+      "longitude": 135.5,
+      "label": "NAV-03",
+      "values": {
+        "windSpeed": 15.1,
+        "windDirection": 96.0,
+        "gust": 20.0,
+        "waveHeight": 2.9,
+        "waveDirection": 108.0,
+        "wavePeriod": 8.3,
+        "seaCurrent": 0.7,
+        "pressure": 1008.0,
+        "precipitation": 13.0
+      }
+    },
+    {
+      "id": "7A1C9DE8-E33E-469B-B8FA-9873252A0704",
+      "latitude": 11.3,
+      "longitude": 126.5,
+      "label": "NAV-04",
+      "values": {
+        "windSpeed": 9.2,
+        "windDirection": 78.0,
+        "gust": 12.4,
+        "waveHeight": 1.4,
+        "waveDirection": 92.0,
+        "wavePeriod": 6.8,
+        "seaCurrent": 0.45,
+        "pressure": 1015.0,
+        "precipitation": 3.0
+      }
+    },
+    {
+      "id": "839B618C-56B8-413A-8208-3B67A8450C05",
+      "latitude": 11.8,
+      "longitude": 131.5,
+      "label": "NAV-05",
+      "values": {
+        "windSpeed": 12.8,
+        "windDirection": 84.0,
+        "gust": 17.0,
+        "waveHeight": 2.1,
+        "waveDirection": 98.0,
+        "wavePeriod": 7.6,
+        "seaCurrent": 0.6,
+        "pressure": 1011.0,
+        "precipitation": 7.0
+      }
+    },
+    {
+      "id": "7A514D56-A115-42DD-9286-2AF0DBE34E06",
+      "latitude": 12.2,
+      "longitude": 136.0,
+      "label": "NAV-06",
+      "values": {
+        "windSpeed": 16.8,
+        "windDirection": 101.0,
+        "gust": 22.0,
+        "waveHeight": 3.2,
+        "waveDirection": 112.0,
+        "wavePeriod": 8.7,
+        "seaCurrent": 0.82,
+        "pressure": 1006.0,
+        "precipitation": 15.0
+      }
+    },
+    {
+      "id": "9BD09A3E-EA5D-4833-94C1-1E394D2B5407",
+      "latitude": 15.0,
+      "longitude": 127.2,
+      "label": "NAV-07",
+      "values": {
+        "windSpeed": 10.1,
+        "windDirection": 76.0,
+        "gust": 13.0,
+        "waveHeight": 1.6,
+        "waveDirection": 88.0,
+        "wavePeriod": 6.9,
+        "seaCurrent": 0.48,
+        "pressure": 1014.0,
+        "precipitation": 2.0
+      }
+    },
+    {
+      "id": "4CB4BEFF-C0EE-44D5-BB35-6C1B99A5A508",
+      "latitude": 15.4,
+      "longitude": 132.1,
+      "label": "NAV-08",
+      "values": {
+        "windSpeed": 13.7,
+        "windDirection": 82.0,
+        "gust": 18.0,
+        "waveHeight": 2.4,
+        "waveDirection": 96.0,
+        "wavePeriod": 7.8,
+        "seaCurrent": 0.62,
+        "pressure": 1010.0,
+        "precipitation": 6.0
+      }
+    },
+    {
+      "id": "1AA2A32C-1B09-4E42-9C2D-5D33C6E8EF09",
+      "latitude": 15.8,
+      "longitude": 136.3,
+      "label": "NAV-09",
+      "values": {
+        "windSpeed": 17.6,
+        "windDirection": 98.0,
+        "gust": 24.0,
+        "waveHeight": 3.6,
+        "waveDirection": 114.0,
+        "wavePeriod": 9.1,
+        "seaCurrent": 0.88,
+        "pressure": 1004.0,
+        "precipitation": 18.0
+      }
+    }
+  ]
+}

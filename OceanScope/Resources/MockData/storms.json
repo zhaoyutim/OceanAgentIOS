@@ -1,0 +1,22 @@
+[
+  {
+    "id": "D02FD1AA-720D-4A1F-9712-BD087E74F801",
+    "name": "Kiro",
+    "category": "tropicalStorm",
+    "latitude": 13.4,
+    "longitude": 138.2,
+    "maxWindKnots": 52.0,
+    "movement": "WNW 12 kt",
+    "distanceFromFocusNM": 345.0
+  },
+  {
+    "id": "8824B5D3-6455-41D0-A0FE-42088F1A9602",
+    "name": "Lani",
+    "category": "tropicalDepression",
+    "latitude": 7.9,
+    "longitude": 136.8,
+    "maxWindKnots": 28.0,
+    "movement": "NW 8 kt",
+    "distanceFromFocusNM": 290.0
+  }
+]

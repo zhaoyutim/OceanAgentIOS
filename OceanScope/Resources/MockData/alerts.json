@@ -1,0 +1,29 @@
+[
+  {
+    "id": "86C6A065-93E3-4AB7-B1C9-BD7E667A1701",
+    "title": "Heavy Swell Advisory",
+    "summary": "Long-period easterly swell will push exposed eastern transit lanes above comfort thresholds during the next 24 hours.",
+    "region": "Eastern box",
+    "severity": "warning",
+    "issuedAt": "2026-03-20",
+    "expiresAt": "2026-03-21"
+  },
+  {
+    "id": "38E16D98-04D1-448D-93A8-B1E4A40C9902",
+    "title": "Squall Corridor",
+    "summary": "Repeated convective lines may degrade visibility and produce short bursts of strong gusts in the northeast quadrant.",
+    "region": "Northeast quadrant",
+    "severity": "caution",
+    "issuedAt": "2026-03-20",
+    "expiresAt": "2026-03-21"
+  },
+  {
+    "id": "2F8A95C0-C13D-46DF-B711-D4EC11C81D03",
+    "title": "Tropical Monitoring Notice",
+    "summary": "Continue monitoring the eastern tropical corridor for additional low-pressure organization near active vessel traffic.",
+    "region": "Eastern corridor",
+    "severity": "information",
+    "issuedAt": "2026-03-20",
+    "expiresAt": "2026-03-22"
+  }
+]

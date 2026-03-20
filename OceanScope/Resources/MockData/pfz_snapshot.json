@@ -1,0 +1,154 @@
+{
+  "date": "2026-03-20",
+  "region": {
+    "id": "western-pacific-pfz",
+    "name": "Western Pacific Warm Pool",
+    "centerLatitude": 11.5,
+    "centerLongitude": 132.5,
+    "latitudeDelta": 12.0,
+    "longitudeDelta": 14.0
+  },
+  "headline": "Warm, moderately productive waters are clustering along the Philippine Sea transition zone.",
+  "notes": [
+    "High demo PFZ scores align with warm SST and moderate chlorophyll rather than peak productivity.",
+    "Current structure suggests a usable frontal boundary on the eastern half of the domain.",
+    "Mixed layer depth stays moderate, which supports stable upper-ocean habitat in the demo model."
+  ],
+  "points": [
+    {
+      "id": "8F0D72E6-B639-4A4C-9EAC-F52776A32701",
+      "latitude": 8.0,
+      "longitude": 127.0,
+      "label": "PFZ-01",
+      "values": {
+        "sst": 27.4,
+        "chlorophyll": 0.28,
+        "seaLevelAnomaly": 12.0,
+        "surfaceCurrent": 0.62,
+        "salinity": 34.1,
+        "mixedLayerDepth": 48.0,
+        "oxygen": 5.8
+      }
+    },
+    {
+      "id": "D0CC3E85-A78E-49B0-A305-119B1A925302",
+      "latitude": 8.5,
+      "longitude": 131.0,
+      "label": "PFZ-02",
+      "values": {
+        "sst": 28.1,
+        "chlorophyll": 0.34,
+        "seaLevelAnomaly": 15.0,
+        "surfaceCurrent": 0.74,
+        "salinity": 34.3,
+        "mixedLayerDepth": 55.0,
+        "oxygen": 5.9
+      }
+    },
+    {
+      "id": "1A1BCEB0-83B7-4C32-92E0-B037FF532703",
+      "latitude": 8.8,
+      "longitude": 135.0,
+      "label": "PFZ-03",
+      "values": {
+        "sst": 29.0,
+        "chlorophyll": 0.41,
+        "seaLevelAnomaly": 17.0,
+        "surfaceCurrent": 0.81,
+        "salinity": 34.6,
+        "mixedLayerDepth": 61.0,
+        "oxygen": 5.6
+      }
+    },
+    {
+      "id": "A41B92F4-75ED-43A8-BAB6-F1E58E6EA804",
+      "latitude": 11.5,
+      "longitude": 126.5,
+      "label": "PFZ-04",
+      "values": {
+        "sst": 26.8,
+        "chlorophyll": 0.22,
+        "seaLevelAnomaly": 9.0,
+        "surfaceCurrent": 0.48,
+        "salinity": 33.9,
+        "mixedLayerDepth": 39.0,
+        "oxygen": 6.2
+      }
+    },
+    {
+      "id": "90BCA624-4F5C-446E-BEFE-6E0E0B93CC05",
+      "latitude": 11.8,
+      "longitude": 131.5,
+      "label": "PFZ-05",
+      "values": {
+        "sst": 27.9,
+        "chlorophyll": 0.37,
+        "seaLevelAnomaly": 14.0,
+        "surfaceCurrent": 0.68,
+        "salinity": 34.2,
+        "mixedLayerDepth": 52.0,
+        "oxygen": 6.0
+      }
+    },
+    {
+      "id": "05FB5061-046E-4F6A-8AA3-8C6C56D7E006",
+      "latitude": 12.1,
+      "longitude": 136.0,
+      "label": "PFZ-06",
+      "values": {
+        "sst": 28.7,
+        "chlorophyll": 0.46,
+        "seaLevelAnomaly": 18.0,
+        "surfaceCurrent": 0.88,
+        "salinity": 34.7,
+        "mixedLayerDepth": 70.0,
+        "oxygen": 5.5
+      }
+    },
+    {
+      "id": "1B70B41F-C641-49A2-A7B1-F6A379F0CF07",
+      "latitude": 15.0,
+      "longitude": 127.5,
+      "label": "PFZ-07",
+      "values": {
+        "sst": 25.8,
+        "chlorophyll": 0.18,
+        "seaLevelAnomaly": 6.0,
+        "surfaceCurrent": 0.36,
+        "salinity": 33.7,
+        "mixedLayerDepth": 34.0,
+        "oxygen": 6.4
+      }
+    },
+    {
+      "id": "A4E6A5D4-5561-47AE-B5B0-BDF4C7108B08",
+      "latitude": 15.4,
+      "longitude": 132.0,
+      "label": "PFZ-08",
+      "values": {
+        "sst": 26.6,
+        "chlorophyll": 0.24,
+        "seaLevelAnomaly": 10.0,
+        "surfaceCurrent": 0.52,
+        "salinity": 34.0,
+        "mixedLayerDepth": 44.0,
+        "oxygen": 6.1
+      }
+    },
+    {
+      "id": "2B00EE0C-43B1-45A2-BD12-76D121425309",
+      "latitude": 15.7,
+      "longitude": 136.5,
+      "label": "PFZ-09",
+      "values": {
+        "sst": 27.1,
+        "chlorophyll": 0.31,
+        "seaLevelAnomaly": 13.0,
+        "surfaceCurrent": 0.58,
+        "salinity": 34.4,
+        "mixedLayerDepth": 58.0,
+        "oxygen": 5.7
+      }
+    }
+  ]
+}
